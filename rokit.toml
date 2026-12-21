@@ -1,0 +1,5 @@
+# Herramientas del proyecto. Rokit instala exactamente estas versiones.
+# Para instalarlas: abre una terminal en esta carpeta y escribe `rokit install`.
+
+[tools]
+rojo = "rojo-rbx/rojo@7.8.1"
