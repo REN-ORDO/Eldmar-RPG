@@ -1,0 +1,13 @@
+# Archivos que genera Rojo al construir el juego
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+sourcemap.json

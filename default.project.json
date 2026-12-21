@@ -1,0 +1,35 @@
+{
+  "name": "Eldmar",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Compartido": {
+        "$path": "src/shared"
+      },
+      "Remotos": {
+        "$className": "Folder",
+        "DatosActualizados": {
+          "$className": "RemoteEvent"
+        },
+        "PedirXPDePrueba": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+
+    "ServerScriptService": {
+      "Servidor": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Cliente": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}
